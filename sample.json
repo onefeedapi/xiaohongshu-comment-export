@@ -1,0 +1,24 @@
+[
+  {
+    "code": "ok",
+    "data": {
+      "items": [
+        {
+          "id": "c1",
+          "text": "请问多少钱？",
+          "metrics": {
+            "likes": 5
+          }
+        },
+        {
+          "id": "c2",
+          "text": "contact@example.org"
+        },
+        {
+          "id": "c1",
+          "text": "重复"
+        }
+      ]
+    }
+  }
+]
