@@ -17,6 +17,22 @@ python3 export.py --dry-run --url "https://www.xiaohongshu.com/explore/NOTE_ID" 
 
 [Console · 控制台](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-comment-export) · [Pricing · 定价](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-comment-export)
 
+## 小红书一级评论导出 · Export a single thread
+
+已有笔记链接时可跳过搜索。先把 `--max-pages` 设为 1，检查 CSV 的编码和脱敏效果，再确定是否扩大范围。自己写客户端时，保留原笔记和排序条件，用返回的下一页游标继续。游标为空或重复就停止。
+
+Replace the placeholder with a public note ID. Keep the same note and sort order between pages. Stop on a missing or repeated cursor. Count top-level comments separately from replies.
+
+API 参数示例 · Example parameters for `xiaohongshu.notes.comments.list`
+
+```json
+{
+  "url": "https://www.xiaohongshu.com/explore/<NOTE_ID>"
+}
+```
+
+[操作说明 · Guide](https://onefeedapi.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-comment-export&utm_content=readme)
+
 ## Xiaohongshu comments to CSV
 
 小红书评论导出。输入保存的评论页，按评论编号去重，省略作者字段，初步遮盖邮箱和中国大陆手机号。自由文本仍可能包含隐私，分享前请人工复核。 Export comment text and engagement with basic contact masking. Review free text before sharing.
