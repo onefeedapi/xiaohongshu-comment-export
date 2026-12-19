@@ -57,3 +57,9 @@ python3 report.py private/page1.json private/page2.json --out result.csv
 [OneFeedAPI Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-comment-export) · [xiaohongshu.notes.comments.list](https://onefeedapi.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-comment-export)
 
 脚本不发起请求。获取新数据可能按页计费，请先核对[价格](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-comment-export)。
+
+**[小红书评论 CSV 核对](https://onefeedapi.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-comment-export&utm_content=field_note)**
+
+导入表格时把评论编号设为文本，按编号查重。一级评论的回复数只是一项统计，不能算作已导出的回复正文。
+
+Count distinct top-level IDs and report nested reply counts separately.
