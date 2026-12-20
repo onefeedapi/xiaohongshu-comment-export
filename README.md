@@ -46,6 +46,27 @@ python3 -m unittest
 python3 report.py --out demo.csv
 ```
 
+## 复核跨页重复 · Check a two-page export
+
+[在线切换去重前后](https://onefeedapi.github.io/agent-integrations/comment-audit/) · [Interactive example](https://onefeedapi.github.io/agent-integrations/comment-audit/#en)
+
+下载示例里的 [pages.json](https://onefeedapi.github.io/agent-integrations/comment-audit/pages.json)，放在 report.py 旁边。这个文件用数组保存两页虚构数据，下面的命令可直接核验，不会写入文件。
+
+```sh
+python3 - <<'PYTHON'
+import json
+from pathlib import Path
+from report import read_page, report
+
+pages = json.loads(Path('pages.json').read_text(encoding='utf-8'))
+rows = [read_page(page) for page in pages]
+ids = [row['id'] for row in report(rows)]
+print(sum(map(len, rows)), len(ids), ids)
+PYTHON
+```
+
+Expect 8 input rows and 6 IDs, 101 through 106. IDs 101 and 102 occur on both pages. A check that compares only the last ID on page one with the first ID on page two misses both overlaps. Use the full ID set for the same note. The CSV exporter keeps rows without IDs, while the interactive audit sets them aside for review.
+
 ## Saved responses · 使用已有响应
 
 Save each successful API JSON response as a separate UTF-8 file containing data.items. Keep private data outside version control. Existing output files are never overwritten.
