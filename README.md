@@ -46,9 +46,9 @@ python3 -m unittest
 python3 report.py --out demo.csv
 ```
 
-## 复核跨页重复 · Check a two-page export
+## 导出小红书评论到 Excel · Verify a two-page CSV export
 
-[在线切换去重前后](https://onefeedapi.github.io/agent-integrations/comment-audit/) · [Interactive example](https://onefeedapi.github.io/agent-integrations/comment-audit/#en)
+[Python 和 n8n 导出教程](https://onefeedapi.github.io/agent-integrations/comment-audit/) · [Interactive example](https://onefeedapi.github.io/agent-integrations/comment-audit/#en)
 
 下载示例里的 [pages.json](https://onefeedapi.github.io/agent-integrations/comment-audit/pages.json)，放在 report.py 旁边。这个文件用数组保存两页虚构数据，下面的命令可直接核验，不会写入文件。
 
