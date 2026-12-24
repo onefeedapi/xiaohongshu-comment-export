@@ -4,6 +4,20 @@
 
 Start with a note link for top-level comments. If you only have a keyword, search first and select one result. Search and comment pages are billed separately. The sample keeps the first occurrence of c1. Review free text before sharing the CSV.
 
+<!-- task-install -->
+
+## Group feedback by product variant
+
+[Review instructions](https://github.com/onefeedapi/skills/tree/main/rednote-review-variants)
+
+```sh
+npx skills add onefeedapi/skills --skill rednote-review-variants
+```
+
+Two comments mention leaks for the large variant. A third gives no size. Keep the third unclassified. These comments cannot establish a defect rate.
+
+<!-- /task-install -->
+
 ## Try the example and check the result
 
 Run from the repository root.

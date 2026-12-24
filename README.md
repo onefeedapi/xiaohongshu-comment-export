@@ -24,6 +24,22 @@ python3 export.py --dry-run --url "https://www.xiaohongshu.com/explore/NOTE_ID" 
 
 默认不联网。单次上限与本次运行的总预算均以美元计。剩余额度不足单次上限时提前停止。超时或回执异常不自动重试，重跑前请先核对账单。旧版 report.py 命令独立于新版预算控制。
 
+<!-- task-install -->
+
+## 按商品规格整理反馈 · Group feedback by product variant
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/rednote-review-variants)
+
+```sh
+npx skills add onefeedapi/skills --skill rednote-review-variants
+```
+
+只用本地样本。两条明确提到大号漏水，一条没写规格。列出大号两条、未知一条，不推算商品缺陷率。
+
+Two comments mention leaks for the large variant. A third gives no size. Keep the third unclassified. These comments cannot establish a defect rate.
+
+<!-- /task-install -->
+
 ## 小红书一级评论导出 · Export a single thread
 
 已有笔记链接时可跳过搜索。先把 `--max-pages` 设为 1，检查 CSV 的编码和脱敏效果，再确定是否扩大范围。自己写客户端时，保留原笔记和排序条件，用返回的下一页游标继续。游标为空或重复就停止。

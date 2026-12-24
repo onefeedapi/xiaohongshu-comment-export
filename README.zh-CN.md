@@ -4,6 +4,20 @@
 
 有笔记链接可直接导出一级评论。只有关键词时先搜索，再按编号选择一篇，搜索与评论分页分别计费。样例的 c1 重复出现，导出后只保留第一条。分享表格前复核正文里的个人信息。
 
+<!-- task-install -->
+
+## 按商品规格整理反馈
+
+[查看技能说明](https://github.com/onefeedapi/skills/tree/main/rednote-review-variants)
+
+```sh
+npx skills add onefeedapi/skills --skill rednote-review-variants
+```
+
+只用本地样本。两条明确提到大号漏水，一条没写规格。列出大号两条、未知一条，不推算商品缺陷率。
+
+<!-- /task-install -->
+
 ## 示例与结果核对
 
 在仓库根目录运行。
